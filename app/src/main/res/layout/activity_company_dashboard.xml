@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".companyActivities.companyDashboard">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:orientation="horizontal"
+        android:layout_gravity="right">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:gravity="left">
+            <ImageView
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:src="@drawable/logo_blue"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="6"
+            android:gravity="center|right">
+
+            <ImageView
+                android:id="@+id/search"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:tint="@color/AppTheme"
+                android:src="@drawable/search"
+                />
+            <ImageView
+                android:id="@+id/update"
+                android:tint="@color/Gray"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_marginLeft="@dimen/_15sdp"
+                android:src="@drawable/update"/>
+            <ImageView
+                android:layout_width="@dimen/_13sdp"
+                android:layout_height="@dimen/_13sdp"
+                android:layout_marginLeft="@dimen/_15sdp"
+                android:src="@drawable/log_out"
+                android:text="Log Out"
+                android:tint="@color/Red"
+                android:id="@+id/logout" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+  <ScrollView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:scrollbars="none">
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="@dimen/_15sdp"
+          android:orientation="vertical">
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:padding="@dimen/_15sdp"
+              android:orientation="vertical"
+              android:layout_gravity="right"
+              android:layout_marginBottom="@dimen/_15sdp">
+
+              <TextView
+                  android:id="@+id/dCompanyName"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:gravity="left"
+                  android:text="Company Name"
+                  android:textSize="@dimen/_24ssp" />
+              <TextView
+                  android:id="@+id/hrName"
+                  android:layout_marginTop="@dimen/_5sdp"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:gravity="left"
+                  android:text="HR Name"
+                  android:textSize="@dimen/_14ssp" />
+              <TextView
+                  android:id="@+id/email"
+                  android:layout_marginTop="@dimen/_5sdp"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:gravity="left"
+                  android:text="Company Email"
+                  android:textSize="@dimen/_14ssp" />
+          </LinearLayout>
+
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:gravity="center"
+              android:orientation="horizontal"
+              android:padding="@dimen/_10sdp">
+              <LinearLayout
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="3"
+                  android:gravity="center"
+                  android:id="@+id/departments"
+                  android:orientation="vertical">
+                  <ImageView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="@dimen/_50sdp"
+                      android:src="@drawable/department"/>
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:layout_marginTop="@dimen/_5sdp"
+                      android:textSize="@dimen/_11ssp"
+                      android:text="Departments"/>
+              </LinearLayout>
+              <LinearLayout
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="3"
+                  android:gravity="center"
+                  android:id="@+id/products"
+                  android:orientation="vertical">
+                  <ImageView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="@dimen/_50sdp"
+                      android:tint="@color/Gray"
+                      android:src="@drawable/product_service"/>
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:layout_marginTop="@dimen/_5sdp"
+                      android:textSize="@dimen/_11ssp"
+                      android:text="Product / Service"/>
+              </LinearLayout>
+          </LinearLayout>
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:gravity="center"
+              android:orientation="horizontal"
+              android:padding="@dimen/_10sdp">
+              <LinearLayout
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="3"
+                  android:gravity="center"
+                  android:id="@+id/working"
+                  android:orientation="vertical">
+                  <ImageView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="@dimen/_50sdp"
+                      android:tint="@color/Gray"
+                      android:src="@drawable/current_employee"/>
+                  <TextView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="wrap_content"
+                      android:gravity="center"
+                      android:layout_marginTop="@dimen/_5sdp"
+                      android:textSize="@dimen/_11ssp"
+                      android:text="Working Employee"/>
+              </LinearLayout>
+              <LinearLayout
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="3"
+                  android:gravity="center"
+                  android:id="@+id/former"
+                  android:orientation="vertical">
+                  <ImageView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="@dimen/_50sdp"
+                      android:src="@drawable/profile_default"/>
+                  <TextView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="wrap_content"
+                      android:gravity="center"
+                      android:layout_marginTop="@dimen/_5sdp"
+                      android:textSize="@dimen/_11ssp"
+                      android:text="Former Employee"/>
+              </LinearLayout>
+              <LinearLayout
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="3"
+                  android:gravity="center"
+                  android:id="@+id/interns"
+                  android:orientation="vertical">
+                  <ImageView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="@dimen/_50sdp"
+                      android:src="@drawable/interns"/>
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:layout_marginTop="@dimen/_5sdp"
+                      android:textSize="@dimen/_11ssp"
+                      android:text="Interns"/>
+              </LinearLayout>
+
+          </LinearLayout>
+
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:gravity="center"
+              android:orientation="horizontal"
+              android:padding="@dimen/_10sdp">
+              <LinearLayout
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="3"
+                  android:gravity="center"
+                  android:id="@+id/approveExp"
+                  android:orientation="vertical">
+                  <ImageView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="@dimen/_50sdp"
+                      android:src="@drawable/approve_experience"/>
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:layout_marginTop="@dimen/_5sdp"
+                      android:textSize="@dimen/_11ssp"
+                      android:text="Approve Experience"/>
+              </LinearLayout>
+              <LinearLayout
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="3"
+                  android:gravity="center"
+                  android:id="@+id/illiterate"
+                  android:orientation="vertical">
+                  <ImageView
+                      android:layout_width="@dimen/_50sdp"
+                      android:layout_height="@dimen/_50sdp"
+                      android:tint="@color/Gray"
+                      android:src="@drawable/i_employee"/>
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:textSize="@dimen/_11ssp"
+                      android:layout_marginTop="@dimen/_5sdp"
+                      android:text="Illiterate Employees"/>
+              </LinearLayout>
+
+          </LinearLayout>
+
+      </LinearLayout>
+  </ScrollView>
+
+</LinearLayout>

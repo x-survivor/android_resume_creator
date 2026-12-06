@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/app_logo"
+        android:label="Android Resume Creator"
+        android:roundIcon="@drawable/app_logo_round"
+        android:supportsRtl="false"
+        android:theme="@style/Theme.Testing"
+        tools:targetApi="31">
+        <activity
+            android:name=".companyPortfolio"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.uploadProductImage"
+            android:exported="false" />
+        <activity
+            android:name=".addEditProducts"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.products"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.addEditDepartment"
+            android:exported="false" />
+        <activity
+            android:name=".View_noLogin"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".companyActivities.companyPreview"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.addEditEmployees"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.interns"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.workingEmployees"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.approveExp"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.formerEmployees"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.editDepartment"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.departments"
+            android:exported="false" />
+        <activity
+            android:name=".editSkill"
+            android:exported="false" />
+        <activity
+            android:name=".edit"
+            android:exported="false" />
+        <activity
+            android:name=".upload"
+            android:exported="false" />
+        <activity
+            android:name=".profileView"
+            android:exported="false" />
+        <activity
+            android:name=".resetPassword"
+            android:exported="false" />
+        <activity
+            android:name=".accountApproval"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.illiterateEmployees"
+            android:exported="false" />
+        <activity
+            android:name=".updateProfile"
+            android:exported="false" />
+        <activity
+            android:name=".adminDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.companyDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".forget"
+            android:exported="false" />
+        <activity
+            android:name=".companyActivities.companyLogin"
+            android:exported="false" />
+        <activity
+            android:name=".search"
+            android:exported="false" />
+        <activity
+            android:name=".createResume"
+            android:exported="false" />
+        <activity
+            android:name=".UserDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".register"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

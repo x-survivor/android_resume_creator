@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "517661973097",
+    "firebase_url" : "https://testing-fe040-default-rtdb.firebaseio.com/",
+    "project_id": "testing-fe040",
+    "storage_bucket": "testing-fe040.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517661973097:android:5bbd7a03b29d54d06ae0f8",
+        "android_client_info": {
+          "package_name": "com.example.testing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG0VRSjc1-PXpUNNsO3sdMIT6l3UXHbw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
